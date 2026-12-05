@@ -54,6 +54,8 @@ Places to learn, share your progress, and get inspired by others.
     
 -   **[Product Hunt](https://www.producthunt.com/)** - The place to launch and discover new products. A successful launch here can be a game-changer.
     
+-   **[RadarMakers](https://radarmakers.com/)** - [Free] Launch directory where indie makers list their products and collect ratings and comments.
+    
 -   **[MicroConf](https://microconf.com/)** - A community and series of events for non-venture backed SaaS founders. High-quality content and connections.
     
 -   **[r/SideProject](https://www.reddit.com/r/SideProject/)** & **[r/Entrepreneur](https://www.reddit.com/r/Entrepreneur/)** & **[r/startups](https://www.reddit.com/r/Startups/) - Reddit communities for sharing progress, asking questions, and getting feedback.
