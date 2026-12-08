@@ -199,6 +199,7 @@ Don't ignore the boring stuff.
 -   **[Termly](https://termly.io/)** - [Freemium] Generate privacy policies, terms and conditions, and other legal documents for your website.
     
 -   **[Wave](https://www.waveapps.com/)** - [Free] Free accounting, invoicing, and receipt tracking software for small businesses.
+-   **[IMBA Wallet](https://imbawallet.com/)** - [Freemium] Multi-chain crypto wallet (USDT, TON, BTC) issuing 3-D Secure virtual Visa/Mastercard cards (Apple Pay & Google Pay), 150+ country travel eSIMs, ~20,000 gift cards, and MIT-licensed Agent MCP/OpenAPI (`https://api-docs.imbawallet.com/agent`).
     
 
 ## Must-Follow People
