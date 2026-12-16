@@ -161,6 +161,8 @@ A curated list of free and paid tools to build, launch, and grow your project.
 
 -   **[ConvertKit](https://convertkit.com/)** - [Freemium] The email marketing platform built for creators. Powerful automations.
     
+-   **[FairValid](https://fairvalid.com/)** - [Freemium] Checks supplied email lists before outreach, keeping uncertain results explicit.
+    
 -   **[MailerLite](https://www.mailerlite.com/)** - [Freemium] A user-friendly and affordable email marketing tool with a great free plan.
     
 -   **[Beehiiv](https://www.beehiiv.com/)** - [Freemium] A modern platform for building, growing, and monetizing a newsletter.
