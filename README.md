@@ -80,6 +80,8 @@ Learn while you work, walk, or commute.
 
 In-depth tutorials and frameworks for specific challenges.
 
+-   **[Build a branded AI studio for one customer task](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-studio-poster-workflow.mdx)** - [Free guide, Chinese] Test a menu-poster service with a shop’s product photo, a small trial, and a worked order example.
+
 -   **[The Epic Guide to Bootstrapping](https://www.google.com/search?q=https://blog.asmartbear.com/epic-guide-bootstrapping/)** by Clifford Oravec - A long-form, detailed guide on starting a bootstrapped business.
     
 -   **[Marketing for Engineers](https://github.com/goabstract/Marketing-for-Engineers)** by Justin Jackson & Gabriel Weinberg - A collection of resources on the key marketing tactics developers can use.
